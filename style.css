@@ -1,0 +1,154 @@
+/* Estilos básicos para o layout */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* Estilo para as imagens do portfólio */
+.foto-gatito {
+    display: block; /* Garante que ela fique em uma linha própria abaixo do texto */
+    max-width: 300px; /* Define um tamanho máximo para não estourar a tela */
+    height: auto; /* Mantém a proporção da imagem */
+    margin-top: 20px; /* Cria um espaço entre o texto e a imagem */
+    border: 2px solid #333; /* Adiciona uma moldura simples */
+}
+
+header {
+    background: #333;
+    color: #fff;
+    padding: 1rem 0;
+}
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 0;
+}
+
+nav ul li {
+    margin: 0 15px;
+}
+
+nav ul li a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    text-underline-offset: 5px;
+    text-decoration: underline;
+}
+
+main {
+    padding: 20px;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* Estilos específicos para a página de formação */
+#formacao article {
+    margin-bottom: 30px;
+}
+
+.logo-curso {
+    max-width: 100px; /* Logos menores para não poluir o visual */
+    height: auto;
+    margin-top: 10px;
+    filter: grayscale(20%); /* Efeito visual opcional para elegância */
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #ddd;
+    margin: 20px 0;
+}
+
+h2 {
+    color: #2c3e50;
+}
+
+#formacao img {
+    margin-right: 20px; /* Cria um espaço de 20px à direita de cada imagem */
+    margin-bottom: 15px; /* Cria um espaço abaixo, caso elas pulem de linha */
+    vertical-align: middle; /* Alinha as imagens pelo centro se tiverem alturas diferentes */
+}
+
+/* Estilos para os Cards do Portfólio */
+.projeto-card {
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+}
+
+.img-projeto {
+    width: 100%; 
+    max-width: 500px; 
+    height: auto;
+    border-radius: 4px;
+    margin: 15px 0;
+}
+
+.projeto-card a {
+    display: inline-block;
+    padding: 10px 15px;
+    background-color: #333;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+
+.projeto-card {
+    display: flex;
+    flex-direction: column; 
+    align-items: center;    
+    text-align: center;     
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+}
+
+#contato form {
+    display: flex;
+    flex-direction: column;
+    max-width: 400px;
+    margin: 0 auto; 
+}
+
+.campo {
+    margin-bottom: 15px;
+}
+
+.campo label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.campo input, .campo textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; 
+}
+
+#btnEnviar {
+    background-color: #2c3e50;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+#btnEnviar:hover {
+    background-color: #34495e;
+}
